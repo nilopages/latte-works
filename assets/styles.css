@@ -137,3 +137,6 @@ footer { border-top:1px solid var(--line); color:var(--muted); padding:15px 0 24
   .hero img{ grid-column:1; grid-row:1; width:88px; height:88px; margin:0; }
   .hero .intro{ grid-column:1; grid-row:2; min-width:0; }
 }
+
+/* a link inside the hero paragraph must read as a link, not as plain text */
+.hero .intro p a{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
